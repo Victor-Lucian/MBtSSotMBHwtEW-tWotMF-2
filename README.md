@@ -1,6 +1,7 @@
 # MBtSSotMBHwtEW-tWotMF
 
 Acesta este un joc dezvoltat în echipă, de trei membri, în cadrul unui GameJam organizat de **Liceul Tudor Vianu** din București.
+
 Numele complet al jocului: Mystic Breezes: The Spellbound Saga of the Mana-infused Bullet Hell within the Enchanted Woods and the Wonders of the Magic Forest
 
 ## Despre proiect
